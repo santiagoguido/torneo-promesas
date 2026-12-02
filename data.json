@@ -61,12 +61,12 @@
   {
    "categoria": "pb",
    "numero": 6,
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-06"
   },
   {
    "categoria": "pb",
    "numero": 7,
-   "fecha": "2027-01-16"
+   "fecha": "2027-01-17"
   },
   {
    "categoria": "pb",
@@ -106,12 +106,12 @@
   {
    "categoria": "pa",
    "numero": 6,
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-06"
   },
   {
    "categoria": "pa",
    "numero": 7,
-   "fecha": "2027-01-16"
+   "fecha": "2027-01-17"
   },
   {
    "categoria": "pa",
@@ -156,12 +156,12 @@
   {
    "categoria": "sec",
    "numero": 6,
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-06"
   },
   {
    "categoria": "sec",
    "numero": 7,
-   "fecha": "2027-01-16"
+   "fecha": "2027-01-17"
   },
   {
    "categoria": "sec",
@@ -2951,7 +2951,7 @@
    "categoria": "sec",
    "fase": "regular",
    "jornada": 6,
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "14:30",
    "local": "sec-leonardo",
    "visitante": "sec-eder",
@@ -2967,7 +2967,7 @@
    "categoria": "pa",
    "fase": "regular",
    "jornada": 6,
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "15:10",
    "local": "pa-equipo-2",
    "visitante": "pa-equipo-5",
@@ -2983,7 +2983,7 @@
    "categoria": "pb",
    "fase": "regular",
    "jornada": 6,
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "16:00",
    "local": "pb-tere-gonzalez",
    "visitante": "pb-cukis",
@@ -2999,7 +2999,7 @@
    "categoria": "pb",
    "fase": "regular",
    "jornada": 6,
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "16:40",
    "local": "pb-vianney",
    "visitante": "pb-jackie",
@@ -3015,7 +3015,7 @@
    "categoria": "sec",
    "fase": "regular",
    "jornada": 6,
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "17:30",
    "local": "sec-isauro",
    "visitante": "sec-francisco-david",
@@ -3031,7 +3031,7 @@
    "categoria": "pa",
    "fase": "regular",
    "jornada": 6,
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "18:20",
    "local": "pa-equipo-4",
    "visitante": "pa-equipo-3",
@@ -3047,7 +3047,7 @@
    "categoria": "pa",
    "fase": "regular",
    "jornada": 6,
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "19:10",
    "local": "pa-equipo-1",
    "visitante": "pa-fbc-casitas",
@@ -3063,7 +3063,7 @@
    "categoria": "sec",
    "fase": "regular",
    "jornada": 6,
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "hora": "20:00",
    "local": "sec-deportivo-casitas",
    "visitante": "sec-alfred-emiliano",
@@ -3079,7 +3079,7 @@
    "categoria": "pa",
    "fase": "regular",
    "jornada": 7,
-   "fecha": "2027-01-16",
+   "fecha": "2027-01-17",
    "hora": "14:30",
    "local": "pa-equipo-4",
    "visitante": "pa-equipo-5",
@@ -3095,7 +3095,7 @@
    "categoria": "pa",
    "fase": "regular",
    "jornada": 7,
-   "fecha": "2027-01-16",
+   "fecha": "2027-01-17",
    "hora": "15:10",
    "local": "pa-equipo-1",
    "visitante": "pa-equipo-2",
@@ -3111,7 +3111,7 @@
    "categoria": "pa",
    "fase": "regular",
    "jornada": 7,
-   "fecha": "2027-01-16",
+   "fecha": "2027-01-17",
    "hora": "16:00",
    "local": "pa-fbc-casitas",
    "visitante": "pa-equipo-3",
@@ -3127,7 +3127,7 @@
    "categoria": "sec",
    "fase": "regular",
    "jornada": 7,
-   "fecha": "2027-01-16",
+   "fecha": "2027-01-17",
    "hora": "16:40",
    "local": "sec-deportivo-casitas",
    "visitante": "sec-francisco-david",
@@ -3143,7 +3143,7 @@
    "categoria": "pb",
    "fase": "regular",
    "jornada": 7,
-   "fecha": "2027-01-16",
+   "fecha": "2027-01-17",
    "hora": "17:30",
    "local": "pb-jackie",
    "visitante": "pb-cukis",
@@ -3159,7 +3159,7 @@
    "categoria": "pb",
    "fase": "regular",
    "jornada": 7,
-   "fecha": "2027-01-16",
+   "fecha": "2027-01-17",
    "hora": "18:20",
    "local": "pb-tere-gonzalez",
    "visitante": "pb-vianney",
@@ -3175,7 +3175,7 @@
    "categoria": "sec",
    "fase": "regular",
    "jornada": 7,
-   "fecha": "2027-01-16",
+   "fecha": "2027-01-17",
    "hora": "19:10",
    "local": "sec-eder",
    "visitante": "sec-alfred-emiliano",
@@ -3191,7 +3191,7 @@
    "categoria": "sec",
    "fase": "regular",
    "jornada": 7,
-   "fecha": "2027-01-16",
+   "fecha": "2027-01-17",
    "hora": "20:00",
    "local": "sec-leonardo",
    "visitante": "sec-isauro",
@@ -3555,5 +3555,5 @@
    "goles": []
   }
  ],
- "actualizado": "2026-11-30T02:23:58.118Z"
+ "actualizado": "2026-12-02T16:09:24.382Z"
 }
