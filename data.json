@@ -1767,6 +1767,15 @@
    "dorsal": "",
    "foto": "",
    "activo": true
+  },
+  {
+   "id": "jg-mxdnvwn40kzb",
+   "nombre": "Jaime Alejandro",
+   "equipo": "pa-equipo-5",
+   "categoria": "pa",
+   "dorsal": "",
+   "foto": "",
+   "activo": true
   }
  ],
  "partidos": [
@@ -2955,12 +2964,25 @@
    "hora": "14:30",
    "local": "sec-leonardo",
    "visitante": "sec-eder",
-   "golesLocal": 0,
-   "golesVisitante": 0,
-   "estado": "programado",
+   "golesLocal": 6,
+   "golesVisitante": 2,
+   "estado": "jugado",
    "fechaAnterior": "",
    "nota": "",
-   "goles": []
+   "goles": [
+    {
+     "jugador": "sec-leonardo-j01",
+     "cantidad": 5
+    },
+    {
+     "jugador": "sec-leonardo-j04",
+     "cantidad": 1
+    },
+    {
+     "jugador": "sec-eder-j07",
+     "cantidad": 1
+    }
+   ]
   },
   {
    "id": "pa-p5u1mpjms30v",
@@ -2971,12 +2993,33 @@
    "hora": "15:10",
    "local": "pa-equipo-2",
    "visitante": "pa-equipo-5",
-   "golesLocal": 0,
-   "golesVisitante": 0,
-   "estado": "programado",
+   "golesLocal": 4,
+   "golesVisitante": 3,
+   "estado": "jugado",
    "fechaAnterior": "",
    "nota": "",
-   "goles": []
+   "goles": [
+    {
+     "jugador": "pa-equipo-2-j02",
+     "cantidad": 2
+    },
+    {
+     "jugador": "pa-equipo-2-j08",
+     "cantidad": 1
+    },
+    {
+     "jugador": "pa-equipo-2-j05",
+     "cantidad": 1
+    },
+    {
+     "jugador": "pa-equipo-5-j01",
+     "cantidad": 2
+    },
+    {
+     "jugador": "jg-mxdnvwn40kzb",
+     "cantidad": 1
+    }
+   ]
   },
   {
    "id": "pb-g6iu1isi3n8e",
@@ -2988,11 +3031,16 @@
    "local": "pb-tere-gonzalez",
    "visitante": "pb-cukis",
    "golesLocal": 0,
-   "golesVisitante": 0,
-   "estado": "programado",
+   "golesVisitante": 2,
+   "estado": "jugado",
    "fechaAnterior": "",
    "nota": "",
-   "goles": []
+   "goles": [
+    {
+     "jugador": "pb-cukis-j02",
+     "cantidad": 2
+    }
+   ]
   },
   {
    "id": "pb-cw00zroryasn",
@@ -3004,11 +3052,20 @@
    "local": "pb-vianney",
    "visitante": "pb-jackie",
    "golesLocal": 0,
-   "golesVisitante": 0,
-   "estado": "programado",
+   "golesVisitante": 3,
+   "estado": "jugado",
    "fechaAnterior": "",
    "nota": "",
-   "goles": []
+   "goles": [
+    {
+     "jugador": "pb-jackie-j02",
+     "cantidad": 2
+    },
+    {
+     "jugador": "pb-jackie-j04",
+     "cantidad": 1
+    }
+   ]
   },
   {
    "id": "sec-sosb4peb277n",
@@ -3019,12 +3076,33 @@
    "hora": "17:30",
    "local": "sec-isauro",
    "visitante": "sec-francisco-david",
-   "golesLocal": 0,
-   "golesVisitante": 0,
-   "estado": "programado",
+   "golesLocal": 4,
+   "golesVisitante": 2,
+   "estado": "jugado",
    "fechaAnterior": "",
    "nota": "",
-   "goles": []
+   "goles": [
+    {
+     "jugador": "sec-isauro-j07",
+     "cantidad": 1
+    },
+    {
+     "jugador": "jg-mw8myrp8dy7n",
+     "cantidad": 2
+    },
+    {
+     "jugador": "sec-isauro-j06",
+     "cantidad": 1
+    },
+    {
+     "jugador": "sec-francisco-david-j07",
+     "cantidad": 1
+    },
+    {
+     "jugador": "jg-mvoak7zqde4a",
+     "cantidad": 1
+    }
+   ]
   },
   {
    "id": "pa-nzr5c7ii3d0y",
@@ -3035,12 +3113,33 @@
    "hora": "18:20",
    "local": "pa-equipo-4",
    "visitante": "pa-equipo-3",
-   "golesLocal": 0,
-   "golesVisitante": 0,
-   "estado": "programado",
+   "golesLocal": 5,
+   "golesVisitante": 3,
+   "estado": "jugado",
    "fechaAnterior": "",
    "nota": "",
-   "goles": []
+   "goles": [
+    {
+     "jugador": "pa-equipo-3-j01",
+     "cantidad": 2
+    },
+    {
+     "jugador": "pa-equipo-3-j05",
+     "cantidad": 1
+    },
+    {
+     "jugador": "pa-equipo-4-j01",
+     "cantidad": 1
+    },
+    {
+     "jugador": "pa-equipo-4-j10",
+     "cantidad": 2
+    },
+    {
+     "jugador": "pa-equipo-4-j02",
+     "cantidad": 1
+    }
+   ]
   },
   {
    "id": "pa-95g1buvjan22",
@@ -3051,12 +3150,25 @@
    "hora": "19:10",
    "local": "pa-equipo-1",
    "visitante": "pa-fbc-casitas",
-   "golesLocal": 0,
-   "golesVisitante": 0,
-   "estado": "programado",
+   "golesLocal": 3,
+   "golesVisitante": 1,
+   "estado": "jugado",
    "fechaAnterior": "",
    "nota": "",
-   "goles": []
+   "goles": [
+    {
+     "jugador": "pa-fbc-casitas-j02",
+     "cantidad": 1
+    },
+    {
+     "jugador": "pa-equipo-1-j01",
+     "cantidad": 2
+    },
+    {
+     "jugador": "pa-equipo-1-j05",
+     "cantidad": 1
+    }
+   ]
   },
   {
    "id": "sec-60prl23qp35p",
@@ -3067,12 +3179,25 @@
    "hora": "20:00",
    "local": "sec-deportivo-casitas",
    "visitante": "sec-alfred-emiliano",
-   "golesLocal": 0,
-   "golesVisitante": 0,
-   "estado": "programado",
+   "golesLocal": 3,
+   "golesVisitante": 3,
+   "estado": "jugado",
    "fechaAnterior": "",
    "nota": "",
-   "goles": []
+   "goles": [
+    {
+     "jugador": "sec-alfred-emiliano-j10",
+     "cantidad": 2
+    },
+    {
+     "jugador": "sec-alfred-emiliano-j08",
+     "cantidad": 1
+    },
+    {
+     "jugador": "sec-deportivo-casitas-j01",
+     "cantidad": 3
+    }
+   ]
   },
   {
    "id": "pa-455bw3ne4gr9",
@@ -3555,5 +3680,5 @@
    "goles": []
   }
  ],
- "actualizado": "2026-12-02T16:09:24.382Z"
+ "actualizado": "2026-12-07T19:35:43.100Z"
 }
